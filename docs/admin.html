@@ -1324,13 +1324,17 @@
 
         const generateUpdatedIndexHtml = () => {
           const scriptBlock = buildScriptBlock()
+          const sourceHtml = state.sourceIndexHtml.replace(
+            /<script\b(?=[^>]*\bsrc=["']\/@vite\/client(?:\?[^"']*)?["'])[^>]*>\s*<\/script\s*>/gi,
+            ''
+          )
           const regex = new RegExp(
             `<script\\s+type=["']application\\/json["']\\s+id=["']cv-data["']\\s*>[\\s\\S]*?<` +
               `\\/script>`,
             'i'
           )
-          if (state.sourceIndexHtml && regex.test(state.sourceIndexHtml)) {
-            return state.sourceIndexHtml.replace(regex, () => scriptBlock)
+          if (sourceHtml && regex.test(sourceHtml)) {
+            return sourceHtml.replace(regex, () => scriptBlock)
           }
           return [
             '<!doctype html>',
