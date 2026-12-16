@@ -1,0 +1,63 @@
+@import "@fontsource-variable/inter";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", "Inter", sans-serif;
+
+  --color-primary: #0f172a;
+  --color-accent: #c2410c;
+  --color-light: #f8fafc;
+
+  --color-white: var(--color-light);
+  --color-slate-50: var(--color-light);
+  --color-slate-100: var(--color-light);
+  --color-slate-200: color-mix(in srgb, var(--color-primary) 18%, var(--color-light));
+  --color-slate-300: var(--color-light);
+  --color-slate-600: var(--color-primary);
+  --color-slate-700: var(--color-primary);
+  --color-slate-800: var(--color-primary);
+  --color-slate-900: var(--color-primary);
+
+  --color-teal-50: var(--color-light);
+  --color-teal-200: var(--color-accent);
+  --color-teal-300: var(--color-light);
+  --color-teal-400: var(--color-light);
+  --color-teal-800: var(--color-accent);
+  --color-teal-900: var(--color-accent);
+  --color-teal-950: var(--color-primary);
+}
+
+@page {
+  size: A4;
+  margin: 10mm 12mm;
+}
+
+@media print {
+  html,
+  body {
+    background: var(--color-light) !important;
+    color: var(--color-primary) !important;
+    font-size: 10pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  article {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

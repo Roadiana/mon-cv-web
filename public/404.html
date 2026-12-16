@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Page introuvable — Diana ROA</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Inter", "Segoe UI", sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+        background: #f8fafc;
+        line-height: 1.5;
+      }
+
+      main {
+        width: min(640px, 100%);
+        padding: clamp(2rem, 8vw, 4rem);
+        border: 1px solid #cbd5e1;
+        border-radius: 1rem;
+        background: #fff;
+        text-align: center;
+        box-shadow: 0 10px 30px rgb(15 23 42 / 8%);
+      }
+
+      .code {
+        margin: 0;
+        color: #c2410c;
+        font-size: clamp(5rem, 24vw, 9rem);
+        font-weight: 800;
+        line-height: 0.9;
+      }
+
+      h1 {
+        margin: 1.5rem 0 0.75rem;
+        font-size: clamp(1.75rem, 6vw, 2.5rem);
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0 auto 2rem;
+        max-width: 34rem;
+        color: #334155;
+      }
+
+      a {
+        display: inline-block;
+        padding: 0.75rem 1.25rem;
+        border-radius: 0.625rem;
+        background: #c2410c;
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      a:hover {
+        background: #9a3412;
+      }
+
+      a:focus-visible {
+        outline: 3px solid #c2410c;
+        outline-offset: 4px;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        a {
+          transition: background-color 160ms ease;
+        }
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        main {
+          border: 0;
+          box-shadow: none;
+        }
+
+        a {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="code" aria-hidden="true">404</p>
+      <h1>Page introuvable</h1>
+      <p>
+        La page recherchée n'existe pas ou a été déplacée.
+      </p>
+      <a href="./">Revenir à l'accueil du CV</a>
+    </main>
+  </body>
+</html>
