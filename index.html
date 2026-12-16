@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="fr" class="motion-safe:scroll-smooth">
   <head>
+    <script type="module" src="/@vite/client"></script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CV</title>
@@ -17,15 +19,6 @@
           "boutonMenuFermer": "Fermer le menu de navigation",
           "navigationAria": "Navigation principale du CV",
           "lienExterneSuffixe": "(nouvel onglet)",
-          "selecteurLangue": "Sélecteur de langue",
-          "afficherFr": "Afficher le CV en français",
-          "afficherEn": "Afficher le CV en anglais",
-          "qrTitre": "Accès rapide à mon CV",
-          "qrMention": "Scannez pour découvrir mon CV en ligne",
-          "qrTelecharger": "Télécharger le QR Code PNG",
-          "qrEnAttente": "URL publique en attente",
-          "qrErreur": "QR Code indisponible",
-          "qrImageAlt": "QR Code vers le CV en ligne de Diana ROA",
           "libelles": {
             "missions": "Missions",
             "contributions": "Contributions",
@@ -36,21 +29,44 @@
             "disponibilite": "Disponibilité",
             "certification": "Certification professionnelle",
             "organisme": "Organisme",
-            "annee": "Année d'obtention",
+            "annee": "Année d’obtention",
             "resultat": "Résultat",
             "piedDePage": "CV en ligne"
           }
         },
         "navigation": [
-          { "id": "en-tete", "label": "Accueil" },
-          { "id": "profil", "label": "Profil" },
-          { "id": "experiences", "label": "Expériences" },
-          { "id": "formation", "label": "Formation" },
-          { "id": "certifications", "label": "Certifications" },
-          { "id": "competences", "label": "Compétences" },
-          { "id": "langues", "label": "Langues" },
-          { "id": "projets", "label": "Projets" },
-          { "id": "contact", "label": "Contact" }
+          {
+            "id": "en-tete",
+            "label": "Accueil"
+          },
+          {
+            "id": "profil",
+            "label": "Profil"
+          },
+          {
+            "id": "experiences",
+            "label": "Expériences"
+          },
+          {
+            "id": "formation",
+            "label": "Formation"
+          },
+          {
+            "id": "competences",
+            "label": "Compétences"
+          },
+          {
+            "id": "langues",
+            "label": "Langues"
+          },
+          {
+            "id": "projets",
+            "label": "Projets"
+          },
+          {
+            "id": "contact",
+            "label": "Contact"
+          }
         ],
         "sections": {
           "profil": {
@@ -62,12 +78,12 @@
             "sousTitre": "Parcours en analyse de données et gestion administrative"
           },
           "formation": {
-            "titre": "Formation",
+            "titre": "Formation & Certifications",
             "sousTitre": "Parcours académique et spécialisation"
           },
           "certifications": {
             "titre": "Certifications",
-            "sousTitre": "Certifications professionnelles"
+            "sousTitre": ""
           },
           "competences": {
             "titre": "Compétences",
@@ -88,14 +104,13 @@
         },
         "identite": {
           "nom": "Diana ROA",
-          "titre": "Business & Data Analyst | Stratégie | Business Intelligence | Gestion de projets",
+          "titre": "Business process & Data Analyst | Stratégie | Customer service | Gestion de projets",
           "disponibilite": "Stage de 3 à 6 mois – À partir de mars 2027",
-          "localisation": "Basée en Île-de-France",
-          "mobilite": "Mobilité Paris et région parisienne",
-          "accroche": "Formée en Data Analysis & IA à Paris et certifiée ENI Power BI Desktop en 2026, je suis actuellement en Master 1 Stratégie et Management à l’International à l’Université Paris-Saclay, à la recherche de mon prochain projet professionnel.",
+          "accroche": "Diplômée en gestion des entreprises, certifiée Power BI (ENI) et formée en Data Analysis & IA à Paris, je poursuis actuellement un Master 1 Stratégie et Management à l’International à l’Université Paris-Saclay.",
           "photo": {
             "afficher": true,
-            "alt": "Portrait professionnel de Diana ROA"
+            "alt": "Portrait professionnel de Diana ROA",
+            "src": ""
           },
           "liens": [
             {
@@ -117,7 +132,7 @@
         },
         "profil": {
           "paragraphes": [
-            "Dotée de six années d’expérience professionnelle acquises à l’étranger en gestion administrative, préparation et analyse de données, je suis à la recherche d’un stage de 3 à 6 mois à partir de mars 2027 dans les domaines du Business Analysis, du traitement des données, du Customer Service, de la gestion de projets et du management."
+            "Je souhaite consolider mon expérience sur le marché français et mettre mes compétences au service des entreprises dans les domaines de l’analyse de données, de la Business Intelligence, du pilotage de projets et du management opérationnel."
           ]
         },
         "experiences": [
@@ -153,34 +168,56 @@
         ],
         "formation": [
           {
-            "intitule": "Master 1 Stratégie et Management à l’International",
+            "intitule": "Master 1 – Management Stratégique et à l'International",
             "etablissement": "Université Paris-Saclay",
-            "periode": "En cours (2026)",
+            "periode": "En cours",
             "localisation": "",
             "details": ""
           },
           {
-            "intitule": "Data Analyst & IA",
-            "etablissement": "Data Suits, en partenariat avec l’Université Paris 1 Panthéon-Sorbonne",
-            "periode": "2025-2026",
+            "intitule": "Certification Power BI Desktop",
+            "etablissement": "ENI",
+            "periode": "2026",
+            "localisation": "",
+            "details": "Score : 660"
+          },
+          {
+            "intitule": "Bootcamp Data Analyst & IA",
+            "etablissement": "Data Suits, en partenariat avec Université Paris 1 Panthéon-Sorbonne",
+            "periode": "2025–2026",
             "localisation": "",
             "details": ""
           },
           {
-            "intitule": "Licence en gestion des entreprises",
+            "intitule": "SQL Databases Fundamentals",
+            "etablissement": "",
+            "periode": "2025",
+            "localisation": "",
+            "details": ""
+          },
+          {
+            "intitule": "DELF B2 – Français",
+            "etablissement": "",
+            "periode": "2024",
+            "localisation": "",
+            "details": ""
+          },
+          {
+            "intitule": "Licence en Administration des Entreprises (Bac+3)",
             "etablissement": "Politécnico Grancolombiano",
-            "periode": "2016-2019",
+            "periode": "",
             "localisation": "",
             "details": ""
           },
           {
-            "intitule": "Technologue en gestion de projets",
-            "etablissement": "SENA (Service national d’apprentissage de Colombie)",
-            "periode": "2012-2014",
-            "localisation": "",
+            "intitule": "Technologue en Gestion de Projets (Bac+2)",
+            "etablissement": "SENA",
+            "periode": "2012",
+            "localisation": "Bogotá",
             "details": ""
           }
         ],
+        "certifications": [],
         "competences": [
           {
             "categorie": "Data, BI & Outils numériques",
@@ -206,32 +243,6 @@
             ]
           }
         ],
-        "certifications": [
-          {
-            "nom": "Power BI Desktop",
-            "organisme": "ENI",
-            "annee": "2026",
-            "resultat": ""
-          },
-          {
-            "nom": "DELF B2",
-            "organisme": "Ministère de l’Éducation nationale (France)",
-            "annee": "2024",
-            "resultat": ""
-          },
-          {
-            "nom": "SQL",
-            "organisme": "Infinity Training Institute",
-            "annee": "2025",
-            "resultat": ""
-          },
-          {
-            "nom": "Excel avancé",
-            "organisme": "Infinity Training Institute",
-            "annee": "2018",
-            "resultat": ""
-          }
-        ],
         "langues": [
           {
             "langue": "Espagnol",
@@ -239,21 +250,21 @@
           },
           {
             "langue": "Français",
-            "niveau": "Niveau avancé"
+            "niveau": "DELF B2"
           },
           {
             "langue": "Anglais",
-            "niveau": "Intermédiaire"
+            "niveau": "À préciser"
           }
         ],
         "projets": [
           {
-            "titre": "LEARNING EXPEDITION",
-            "domaine": "Conseil régional d'Île-de-France",
-            "misEnAvant": false,
-            "description": "Étude de l’attractivité des fonctions managériales et de l’évolution des attentes professionnelles autour du concept de Conscious Unbossing.",
-            "contributions": "Recherche documentaire, analyse des motivations et des freins au management et préparation d’entretiens semi-directifs.",
-            "livrables": "Synthèse de recherche, grille d’entretien et analyse des enjeux organisationnels.",
+            "titre": "ENERPATCH",
+            "domaine": "Innovation & Gestion de projets",
+            "misEnAvant": true,
+            "description": "Conception d’un concept de dispositif wearable visant à récupérer l’énergie générée par la marche pour contribuer à la recharge des appareils mobiles.",
+            "contributions": "Définition du besoin, conception du MVP, étude utilisateurs, création d’une landing page et analyse d’une enquête auprès de 31 personnes.",
+            "livrables": "Prototype conceptuel, landing page, questionnaire, analyse des retours utilisateurs et définition des KPI.",
             "outils": []
           },
           {
@@ -266,12 +277,12 @@
             "outils": []
           },
           {
-            "titre": "ENERPATCH",
-            "domaine": "Innovation & Gestion de projets",
-            "misEnAvant": true,
-            "description": "Conception d’un concept de dispositif wearable visant à récupérer l’énergie générée par la marche pour contribuer à la recharge des appareils mobiles.",
-            "contributions": "Définition du besoin, conception du MVP, étude utilisateurs, création d’une landing page et analyse d’une enquête auprès de 31 personnes.",
-            "livrables": "Prototype conceptuel, landing page, questionnaire, analyse des retours utilisateurs et définition des KPI.",
+            "titre": "LEARNING EXPEDITION",
+            "domaine": "Conseil régional d'Île-de-France",
+            "misEnAvant": false,
+            "description": "Étude de l’attractivité des fonctions managériales et de l’évolution des attentes professionnelles autour du concept de Conscious Unbossing.",
+            "contributions": "Recherche documentaire, analyse des motivations et des freins au management et préparation d’entretiens semi-directifs.",
+            "livrables": "Synthèse de recherche, grille d’entretien et analyse des enjeux organisationnels.",
             "outils": []
           },
           {
@@ -290,7 +301,9 @@
             "description": "Analyse statistique d’un jeu de données dans le cadre d’un travail universitaire.",
             "contributions": "Calcul et interprétation des statistiques descriptives, analyse de la dispersion, de l’asymétrie et des distributions.",
             "livrables": "Analyse descriptive, interprétation des indicateurs statistiques et lecture des graphiques QQ-plots.",
-            "outils": ["R"]
+            "outils": [
+              "R"
+            ]
           },
           {
             "titre": "INTELLIGENCE ARTIFICIELLE & MANAGEMENT STRATÉGIQUE",
@@ -330,278 +343,11 @@
           "url": "https://roadiana.github.io/mon-cv-web/"
         },
         "translations": {
-          "en": {
-            "ui": {
-              "lienEvitement": "Go to main content",
-              "boutonImprimer": "Print / PDF",
-              "boutonMenuOuvrir": "Open main navigation",
-              "boutonMenuFermer": "Close main navigation",
-              "navigationAria": "Main CV navigation",
-              "lienExterneSuffixe": "(new tab)",
-              "selecteurLangue": "Language selector",
-              "afficherFr": "Display CV in French",
-              "afficherEn": "Show CV in English",
-              "qrTitre": "Quick access to my CV",
-              "qrMention": "Scan to discover my online CV",
-              "qrTelecharger": "Download QR Code PNG",
-              "qrEnAttente": "Public URL pending",
-              "qrErreur": "QR Code unavailable",
-              "qrImageAlt": "QR Code to Diana ROA's online CV",
-              "libelles": {
-                "missions": "Responsibilities",
-                "contributions": "Contributions",
-                "livrables": "Deliverables",
-                "resultats": "Results",
-                "outils": "Tools",
-                "niveau": "Level",
-                "disponibilite": "Availability",
-                "certification": "Professional certification",
-                "organisme": "Organization",
-                "annee": "Year earned",
-                "resultat": "Result",
-                "piedDePage": "Online CV"
-              }
-            },
-            "navigation": [
-              { "id": "en-tete", "label": "Home" },
-              { "id": "profil", "label": "Profile" },
-              { "id": "experiences", "label": "Experience" },
-              { "id": "formation", "label": "Education" },
-              { "id": "certifications", "label": "Certifications" },
-              { "id": "competences", "label": "Skills" },
-              { "id": "langues", "label": "Languages" },
-              { "id": "projets", "label": "Projects" },
-              { "id": "contact", "label": "Contact" }
-            ],
-            "sections": {
-              "profil": { "titre": "Profile", "sousTitre": "" },
-              "experiences": {
-                "titre": "Professional Experience",
-                "sousTitre": "Experience in data analysis and administrative management"
-              },
-              "formation": {
-                "titre": "Education",
-                "sousTitre": "Academic background and specialization"
-              },
-              "certifications": {
-                "titre": "Certifications",
-                "sousTitre": "Professional certifications"
-              },
-              "competences": {
-                "titre": "Skills",
-                "sousTitre": "Technical, analytical and business domains"
-              },
-              "langues": {
-                "titre": "Languages",
-                "sousTitre": "Language proficiency"
-              },
-              "projets": {
-                "titre": "Academic Projects",
-                "sousTitre": "Academic, analytical and project management work"
-              },
-              "contact": {
-                "titre": "Contact",
-                "sousTitre": "Let's discuss an internship opportunity or a project"
-              }
-            },
-            "identite": {
-              "titre": "Business & Data Analyst | Strategy | Business Intelligence | Project Management",
-              "disponibilite": "Internship for 3 to 6 months – Starting March 2027",
-              "localisation": "Based in Île-de-France",
-              "mobilite": "Available in Paris and the Paris region",
-              "accroche": "Trained in Data Analysis & AI in Paris and certified ENI Power BI Desktop in 2026, I am currently pursuing a Master's 1 in Strategic and International Management at Paris-Saclay University and looking for my next professional project.",
-              "photo": {
-                "alt": "Professional portrait of Diana ROA"
-              }
-            },
-            "profil": {
-              "paragraphes": [
-                "With six years of professional experience abroad in administrative management, data preparation and data analysis, I am looking for a 3-to-6-month internship starting in March 2027 in Business Analysis, data processing, Customer Service, project management and management."
-              ]
-            },
-            "experiences": [
-              {
-                "secteur": "E-commerce data analysis and processing",
-                "periode": "February 2022 – November 2024",
-                "localisation": "Bogotá, Colombia",
-                "missions": [
-                  "Extraction, processing and structuring of commercial data with SQL and Power Query.",
-                  "Creation of interactive dashboards with Power BI.",
-                  "Creation of DAX measures and performance indicators.",
-                  "Analysis of sales, revenue, margins and volumes.",
-                  "Identification of the Top 100 products.",
-                  "Analysis of performance by category, city and period.",
-                  "Analysis of commercial trends and identification of areas for improvement."
-                ]
-              },
-              {
-                "secteur": "Administrative management and HR",
-                "periode": "January 2017 – November 2021",
-                "localisation": "Bogotá, Colombia",
-                "missions": [
-                  "Administrative management and monitoring of HR processes.",
-                  "Payroll tracking for approximately 300 [To be completed].",
-                  "Management of employees' administrative files.",
-                  "Design of dashboards and KPI monitoring with Power BI.",
-                  "Continuous improvement of administrative and operational processes.",
-                  "Monitoring of internal procedures and document control."
-                ]
-              }
-            ],
-            "formation": [
-              {
-                "intitule": "Master's 1 Strategy and International Management",
-                "etablissement": "Paris-Saclay University",
-                "periode": "In progress (2026)",
-                "details": ""
-              },
-              {
-                "intitule": "Data Analyst & AI",
-                "etablissement": "Data Suits, in partnership with Université Paris 1 Panthéon-Sorbonne",
-                "periode": "2025-2026",
-                "details": ""
-              },
-              {
-                "intitule": "Bachelor's degree in Business Management",
-                "etablissement": "Politécnico Grancolombiano",
-                "periode": "2016-2019",
-                "details": ""
-              },
-              {
-                "intitule": "Technologist in Project Management",
-                "etablissement": "SENA (Colombia's National Learning Service)",
-                "periode": "2012-2014",
-                "details": ""
-              }
-            ],
-            "competences": [
-              {
-                "categorie": "Data, BI & Digital Tools",
-                "items": [
-                  "Power BI",
-                  "DAX",
-                  "Power Query",
-                  "SQL",
-                  "Excel",
-                  "R (statistical analysis)",
-                  "Data Analytics & Artificial Intelligence"
-                ]
-              },
-              {
-                "categorie": "Business, Strategy & Management",
-                "items": [
-                  "Business Analysis",
-                  "Commercial performance analysis",
-                  "KPI monitoring & decision support",
-                  "Project management",
-                  "Strategy & Management",
-                  "Administrative and HR management"
-                ]
-              }
-            ],
-            "certifications": [
-              {
-                "nom": "Power BI Desktop",
-                "organisme": "ENI",
-                "annee": "2026",
-                "resultat": ""
-              },
-              {
-                "nom": "DELF B2",
-                "organisme": "French Ministry of National Education",
-                "annee": "2024",
-                "resultat": ""
-              },
-              {
-                "nom": "SQL",
-                "organisme": "Infinity Training Institute",
-                "annee": "2025",
-                "resultat": ""
-              },
-              {
-                "nom": "Advanced Excel",
-                "organisme": "Infinity Training Institute",
-                "annee": "2018",
-                "resultat": ""
-              }
-            ],
-            "langues": [
-              { "langue": "Spanish", "niveau": "Native language" },
-              { "langue": "French", "niveau": "Advanced level" },
-              { "langue": "English", "niveau": "Intermediate" }
-            ],
-            "projets": [
-              {
-                "domaine": "Regional Council of Île-de-France",
-                "description": "Study of the attractiveness of managerial roles and the evolving professional expectations around the concept of Conscious Unbossing.",
-                "contributions": "Documentary research, analysis of motivations and barriers to management, and preparation of semi-directive interviews.",
-                "livrables": "Research summary, interview guide and analysis of organizational issues.",
-                "outils": []
-              },
-              {
-                "domaine": "Project Management",
-                "description": "Project management simulation focused on bringing together the teams of two companies within a new head office.",
-                "contributions": "Scoping, planning, WBS, Gantt chart, RACI matrix, governance, KPIs, risk analysis and change management.",
-                "livrables": "34-month schedule, 7 operational phases, 48 planned activities and a register of 19 risks.",
-                "outils": []
-              },
-              {
-                "domaine": "Innovation & Project Management",
-                "description": "Design of a wearable device concept intended to recover the energy generated by walking and contribute to recharging mobile devices.",
-                "contributions": "Needs definition, MVP design, user research, creation of a landing page and analysis of a survey of 31 people.",
-                "livrables": "Conceptual prototype, landing page, questionnaire, user feedback analysis and KPI definition.",
-                "outils": []
-              },
-              {
-                "domaine": "Organizational ethics & Social impact",
-                "description": "Association study focused on social initiatives, supported audiences and the ethical issues of organizations.",
-                "contributions": "Documentary research, analysis of initiatives and social impact, and contribution to collective reflections.",
-                "livrables": "Analysis of social initiatives and contribution to collective recommendations.",
-                "outils": []
-              },
-              {
-                "domaine": "Statistical analysis with R",
-                "description": "Statistical analysis of a dataset as part of university work.",
-                "contributions": "Calculation and interpretation of descriptive statistics, analysis of dispersion, skewness and distributions.",
-                "livrables": "Descriptive analysis, interpretation of indicators and reading of QQ-plots.",
-                "outils": ["R"]
-              },
-              {
-                "domaine": "LVMH",
-                "description": "Analysis of the role of artificial intelligence as strategic infrastructure in LVMH's ecosystem.",
-                "contributions": "Study of suppliers, technological dependencies, switching costs, European alternatives and comparison of AI assistants.",
-                "livrables": "Strategic analysis, comparison of AI tools and critical evaluation of sources and information.",
-                "outils": []
-              }
-            ],
-            "contact": {
-              "message": "Feel free to contact me by email or via LinkedIn to discuss projects in Business Analysis, Business Intelligence, commercial performance analysis or project management.",
-              "elements": [
-                {
-                  "type": "email",
-                  "label": "Email",
-                  "valeur": "diana.roa.fr@gmail.com",
-                  "href": "mailto:diana.roa.fr@gmail.com"
-                },
-                {
-                  "type": "linkedin",
-                  "label": "LinkedIn",
-                  "valeur": "linkedin.com/in/roadiana",
-                  "href": "https://www.linkedin.com/in/roadiana"
-                },
-                {
-                  "type": "github",
-                  "label": "GitHub",
-                  "valeur": "github.com/Roadiana",
-                  "href": "https://github.com/Roadiana"
-                }
-              ]
-            }
-          }
+          "en": {}
         }
       }
     </script>
 
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/main.js?t=1797413240963"></script>
   </body>
 </html>
