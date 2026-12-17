@@ -27,6 +27,67 @@
   --color-teal-950: var(--color-primary);
 }
 
+.cv-project-results {
+  border-radius: 0.5rem;
+  background-color: color-mix(in srgb, var(--color-accent) 8%, white);
+  padding: 0.75rem;
+}
+
+.cv-interactive {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    filter 180ms ease;
+}
+
+.cv-skill-chip {
+  transition:
+    color 180ms ease,
+    border-color 180ms ease;
+}
+
+.cv-social-contact {
+  border-color: var(--color-accent);
+  background-color: color-mix(in srgb, var(--color-accent) 10%, white);
+  color: var(--color-primary);
+}
+
+.cv-social-contact:hover {
+  border-color: var(--color-accent);
+  background-color: color-mix(in srgb, var(--color-accent) 14%, white);
+}
+
+@media (hover: hover) {
+  .cv-interactive:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgb(15 23 42 / 12%);
+  }
+
+  .cv-skill-chip:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 40%, white);
+    color: var(--color-accent);
+  }
+}
+
+.cv-social-contact:active {
+  background-color: color-mix(in srgb, var(--color-accent) 18%, white);
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cv-interactive,
+  .cv-skill-chip {
+    transition: none;
+  }
+
+  .cv-interactive:hover {
+    transform: none;
+  }
+}
+
 @page {
   size: A4;
   margin: 10mm 12mm;
@@ -59,5 +120,16 @@
   article {
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+
+  .cv-interactive,
+  .cv-skill-chip {
+    transition: none !important;
+  }
+
+  .cv-interactive:hover {
+    transform: none !important;
+    box-shadow: none !important;
+    filter: none !important;
   }
 }

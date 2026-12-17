@@ -6,6 +6,7 @@
     <title>Administration du CV — Diana ROA</title>
     <style>
       :root {
+        --cv-accent: #c2410c;
         --bg: #f1f5f9;
         --surface: #ffffff;
         --surface-muted: #f8fafc;
@@ -539,11 +540,13 @@
         font-weight: 500;
         color: #334155;
         text-decoration: none;
+        transition: color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
       }
 
       .cv-nav-link:hover {
         background: #f1f5f9;
-        color: #0f172a;
+        color: var(--cv-accent);
+        transform: translateY(-1px);
       }
 
       .cv-nav-print {
@@ -702,7 +705,9 @@
       }
 
       .cv-h2 {
+        border-left: 3px solid var(--cv-accent);
         margin: 0;
+        padding-left: 8px;
         font-size: 1.25rem;
         font-weight: 700;
         letter-spacing: -0.01em;
@@ -764,7 +769,7 @@
         margin: 2px 0 0;
         font-size: 0.82rem;
         font-weight: 600;
-        color: #134e4a;
+        color: var(--cv-accent);
       }
 
       .cv-meta {
@@ -772,6 +777,11 @@
         font-weight: 500;
         color: #475569;
         text-align: right;
+      }
+
+      .cv-meta div:first-child {
+        color: var(--cv-accent);
+        font-weight: 600;
       }
 
       .preview-viewport.is-mobile .cv-meta {
@@ -787,6 +797,36 @@
 
       .cv-missions li {
         margin-bottom: 4px;
+      }
+
+      .cv-project-results {
+        margin-top: 12px;
+        border-radius: 8px;
+        background-color: color-mix(in srgb, var(--cv-accent) 8%, white);
+        color: #334155;
+        font-size: 0.82rem;
+        line-height: 1.55;
+        padding: 12px;
+      }
+
+      .cv-project-results-heading {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #475569;
+        font-size: 0.75rem;
+        font-weight: 700;
+      }
+
+      .cv-project-results-square {
+        width: 8px;
+        height: 8px;
+        flex: none;
+        background: var(--cv-accent);
+      }
+
+      .cv-project-results p {
+        margin: 6px 0 0;
       }
 
       .cv-grid-2 {
@@ -830,7 +870,7 @@
       }
 
       .cv-project-card {
-        border-left: 4px solid #c2410c;
+        border-left: 4px solid var(--cv-accent);
       }
 
       .cv-span-2 {
@@ -862,6 +902,17 @@
         font-size: 0.78rem;
         font-weight: 500;
         color: #1e293b;
+        transition: color 0.18s ease, border-color 0.18s ease;
+      }
+
+      .cv-pill:hover {
+        border-color: color-mix(in srgb, var(--cv-accent) 40%, white);
+        color: var(--cv-accent);
+      }
+
+      .cv-skill-heading {
+        border-left: 2px solid var(--cv-accent);
+        padding-left: 8px;
       }
 
       .cv-lang-card {
@@ -906,6 +957,7 @@
         display: flex;
         align-items: center;
         gap: 10px;
+        min-height: 56px;
         border: 1px solid #334155;
         background: rgba(30, 41, 59, 0.85);
         border-radius: 12px;
@@ -913,6 +965,93 @@
         color: #ffffff;
         text-decoration: none;
         font-size: 0.78rem;
+        transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+      }
+
+      .cv-contact-card:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 10px rgba(15, 23, 42, 0.12);
+      }
+
+      .cv-contact-social {
+        border-color: var(--cv-accent);
+        background: color-mix(in srgb, var(--cv-accent) 10%, white);
+        color: #0f172a;
+      }
+
+      .cv-contact-social:hover {
+        background: color-mix(in srgb, var(--cv-accent) 14%, white);
+      }
+
+      .cv-contact-social:active {
+        background: color-mix(in srgb, var(--cv-accent) 18%, white);
+        transform: scale(0.98);
+      }
+
+      .cv-contact-icon {
+        color: var(--cv-accent);
+      }
+
+      .cv-contact-social .cv-contact-icon {
+        color: var(--cv-accent);
+      }
+
+      .cv-contact-social .cv-contact-label {
+        color: #475569;
+      }
+
+      .cv-contact-social .cv-contact-val {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        color: #0f172a;
+      }
+
+      .cv-contact-social > span:last-child {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .cv-contact-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 14px;
+      }
+
+      .preview-viewport.is-mobile .cv-contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .preview-viewport.is-mobile .cv-contact-grid .cv-contact-card:not(.cv-contact-social) {
+        grid-column: 1 / -1;
+      }
+
+      @media (max-width: 380px) {
+        .preview-viewport.is-mobile .cv-contact-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .preview-viewport.is-mobile .cv-contact-grid .cv-contact-card:not(.cv-contact-social) {
+          grid-column: auto;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .cv-nav-link,
+        .cv-pill,
+        .cv-contact-card {
+          transition: none;
+        }
+
+        .cv-nav-link:hover,
+        .cv-contact-card:hover {
+          transform: none;
+        }
+
+        .cv-contact-social:active {
+          transform: none;
+        }
       }
 
       .cv-contact-label {
@@ -1610,6 +1749,7 @@
               const g1 = document.createElement('div')
               g1.className = 'field-grid'
               g1.append(
+                makeField('Intitulé du poste (optionnel)', exp.poste || '', (v) => (exp.poste = v)),
                 makeField('Entreprise', exp.entreprise, (v) => (exp.entreprise = v)),
                 makeField('Domaine / Intitulé', exp.secteur, (v) => (exp.secteur = v))
               )
@@ -1652,6 +1792,15 @@
                 card.append(row)
               })
 
+              card.append(
+                makeField(
+                  'Projets et résultats (optionnel)',
+                  exp.resultats || '',
+                  (v) => (exp.resultats = v),
+                  true
+                )
+              )
+
               const addMission = document.createElement('button')
               addMission.type = 'button'
               addMission.className = 'btn btn-sm'
@@ -1671,11 +1820,13 @@
             addExp.textContent = '+ Ajouter une expérience'
             addExp.addEventListener('click', () => {
               d.experiences.push({
+                poste: '',
                 entreprise: 'NOUVELLE ENTREPRISE',
                 secteur: '',
                 periode: '',
                 localisation: '',
                 missions: [''],
+                resultats: '',
               })
               onDataMutated()
               renderEditor()
@@ -2190,8 +2341,8 @@
                 <article class="cv-exp-card">
                   <div class="cv-exp-top">
                     <div>
-                      <h3 class="cv-h3">${escapeHtml(exp.entreprise)}</h3>
-                      <p class="cv-teal-sub">${escapeHtml(exp.secteur)}</p>
+                      <h3 class="cv-h3">${escapeHtml(exp.poste || exp.entreprise)}</h3>
+                      <p class="cv-teal-sub">${escapeHtml(exp.poste ? [exp.entreprise, exp.secteur].filter(Boolean).join(' · ') : exp.secteur)}</p>
                     </div>
                     <div class="cv-meta">
                       ${exp.periode ? `<div>${iconSvg('calendar')} ${escapeHtml(exp.periode)}</div>` : ''}
@@ -2201,6 +2352,19 @@
                   <ul class="cv-missions">
                     ${(exp.missions || []).map((m) => `<li>${escapeHtml(m)}</li>`).join('')}
                   </ul>
+                  ${
+                    exp.resultats
+                      ? `
+                        <div class="cv-project-results">
+                          <div class="cv-project-results-heading">
+                            <span class="cv-project-results-square" aria-hidden="true"></span>
+                            <span>Projets et résultats :</span>
+                          </div>
+                          <p>${escapeHtml(exp.resultats)}</p>
+                        </div>
+                      `
+                      : ''
+                  }
                 </article>
               `
             )
@@ -2259,7 +2423,7 @@
             .map(
               (cat) => `
                 <article class="cv-card-muted">
-                  <h3 class="cv-h3">${escapeHtml(cat.categorie)}</h3>
+                  <h3 class="cv-h3 cv-skill-heading">${escapeHtml(cat.categorie)}</h3>
                   <div class="cv-pills">
                     ${(cat.items || [])
                       .map((sk) => {
@@ -2309,15 +2473,18 @@
 
           const contactElsHtml = (d.contact.elements || [])
             .map(
-              (el) => `
-                <a href="${escapeHtml(sanitizeHref(el.href))}" target="_blank" rel="noopener noreferrer" class="cv-contact-card">
-                  <span style="color:#5eead4">${iconSvg(el.type)}</span>
+              (el) => {
+                const isSocial = el.type === 'linkedin' || el.type === 'github'
+                return `
+                <a href="${escapeHtml(sanitizeHref(el.href))}" target="_blank" rel="noopener noreferrer" class="cv-contact-card${isSocial ? ' cv-contact-social' : ''}">
+                  <span class="cv-contact-icon">${iconSvg(el.type)}</span>
                   <span>
                     <span class="cv-contact-label">${escapeHtml(el.label)}</span>
                     <span class="cv-contact-val">${escapeHtml(el.valeur)}</span>
                   </span>
                 </a>
               `
+              }
             )
             .join('')
 
@@ -2383,7 +2550,7 @@
                 ${renderSectionHeadingPreview(d.sections.contact)}
                 <p class="cv-p" style="color:#e2e8f0">${escapeHtml(d.contact.message)}</p>
                 ${d.contact.localisation ? `<p class="cv-p" style="color:#cbd5e1;font-size:0.78rem">${iconSvg('location')} ${escapeHtml(d.contact.localisation)}</p>` : ''}
-                <div class="cv-grid-3" style="margin-top:14px">${contactElsHtml}</div>
+                <div class="cv-contact-grid">${contactElsHtml}</div>
               </section>
             </div>
           `

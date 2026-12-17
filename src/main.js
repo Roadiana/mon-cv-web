@@ -120,7 +120,7 @@ const getLocalizedData = (data, language) => {
 const renderSectionHeading = (id, sectionData) => `
   <div class="mb-5 border-b border-slate-200 pb-3 print:mb-3 print:pb-2">
     <h2 id="${escapeHtml(id)}-titre" class="flex items-center gap-2.5 text-xl font-bold tracking-tight text-slate-900 sm:text-2xl print:text-lg">
-      <span class="text-slate-900">${getLucideIcon(sectionIcons[id])}</span>
+      <span class="text-teal-900">${getLucideIcon(sectionIcons[id])}</span>
       <span>${escapeHtml(sectionData.titre)}</span>
     </h2>
     ${
@@ -138,7 +138,7 @@ const renderNavbar = (data, language) => {
         <a
           href="#${escapeHtml(item.id)}"
           data-nav-link="${escapeHtml(item.id)}"
-          class="rounded-md px-2.5 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800"
+          class="cv-interactive rounded-md px-2.5 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-teal-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800"
         >
           ${escapeHtml(item.label)}
         </a>
@@ -152,7 +152,7 @@ const renderNavbar = (data, language) => {
         <a
           href="#${escapeHtml(item.id)}"
           data-mobile-nav-link
-          class="block rounded-md px-3 py-2 text-sm font-medium text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800"
+          class="cv-interactive block rounded-md px-3 py-2 text-sm font-medium text-slate-800 transition-colors hover:bg-slate-100 hover:text-teal-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800"
         >
           ${escapeHtml(item.label)}
         </a>
@@ -167,14 +167,14 @@ const renderNavbar = (data, language) => {
         data-language="fr"
         aria-label="${escapeHtml(data.ui.afficherFr)}"
         aria-pressed="${String(language === 'fr')}"
-        class="rounded-md px-2 py-1 text-xs font-bold transition-colors ${language === 'fr' ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-slate-100'}"
+        class="cv-interactive rounded-md px-2 py-1 text-xs font-bold transition-colors ${language === 'fr' ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-slate-100'}"
       >FR</button>
       <button
         type="button"
         data-language="en"
         aria-label="${escapeHtml(data.ui.afficherEn)}"
         aria-pressed="${String(language === 'en')}"
-        class="rounded-md px-2 py-1 text-xs font-bold transition-colors ${language === 'en' ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-slate-100'}"
+        class="cv-interactive rounded-md px-2 py-1 text-xs font-bold transition-colors ${language === 'en' ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-slate-100'}"
       >EN</button>
     </div>
   `
@@ -184,7 +184,7 @@ const renderNavbar = (data, language) => {
       <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <a
           href="#en-tete"
-          class="truncate text-base font-bold tracking-tight text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800"
+          class="cv-interactive truncate text-base font-bold tracking-tight text-slate-900 hover:text-teal-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800"
         >
           ${escapeHtml(data.identite.nom)}
         </a>
@@ -198,7 +198,7 @@ const renderNavbar = (data, language) => {
           <button
             type="button"
             id="print-btn"
-            class="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-teal-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 sm:text-sm"
+            class="cv-interactive inline-flex cursor-pointer items-center gap-2 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-teal-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 sm:text-sm"
           >
             ${getIconSvg('print')}
             <span>${escapeHtml(data.ui.boutonImprimer)}</span>
@@ -210,7 +210,7 @@ const renderNavbar = (data, language) => {
             aria-expanded="false"
             aria-controls="mobile-nav"
             aria-label="${escapeHtml(data.ui.boutonMenuOuvrir)}"
-            class="inline-flex cursor-pointer items-center justify-center rounded-lg border border-slate-300 bg-white p-2 text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 lg:hidden"
+            class="cv-interactive inline-flex cursor-pointer items-center justify-center rounded-lg border border-slate-300 bg-white p-2 text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 lg:hidden"
           >
             <span data-icon-open>${getIconSvg('menu')}</span>
             <span data-icon-close class="hidden">${getIconSvg('close')}</span>
@@ -241,7 +241,7 @@ const renderHero = (data) => {
         <a
           href="${escapeHtml(safeHref)}"
           ${external ? 'target="_blank" rel="noopener noreferrer"' : ''}
-          class="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-800 transition-colors hover:border-teal-800 hover:bg-teal-50 hover:text-teal-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 print:border-0 print:px-0 print:py-0 print:text-xs"
+          class="cv-interactive inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-800 transition-colors hover:border-teal-800 hover:bg-teal-50 hover:text-teal-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 print:border-0 print:px-0 print:py-0 print:text-xs"
         >
           ${getIconSvg(lien.type)}
           <span>${escapeHtml(lien.label)}</span>
@@ -378,16 +378,16 @@ const renderExperiences = (data) => {
           <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-start">
             <div>
               <h3 class="text-lg font-bold text-slate-900 print:text-sm">
-                ${escapeHtml(exp.entreprise)}
+                ${escapeHtml(exp.poste || exp.entreprise)}
               </h3>
               <p class="text-sm font-semibold text-teal-900 print:text-xs">
-                ${escapeHtml(exp.secteur)}
+                ${escapeHtml(exp.poste ? [exp.entreprise, exp.secteur].filter(Boolean).join(' · ') : exp.secteur)}
               </p>
             </div>
             <div class="flex flex-col gap-1 text-xs font-medium text-slate-600 sm:items-end print:text-xs">
               <span class="inline-flex items-center gap-1.5">
                 ${getIconSvg('calendar')}
-                <span>${escapeHtml(exp.periode)}</span>
+                <span class="font-semibold text-teal-900">${escapeHtml(exp.periode)}</span>
               </span>
               <span class="inline-flex items-center gap-1.5">
                 ${getIconSvg('location')}
@@ -397,13 +397,26 @@ const renderExperiences = (data) => {
           </div>
 
           <div class="mt-4 print:mt-2">
-            <h4 class="text-xs font-semibold tracking-wider text-slate-600 uppercase print:sr-only">
+            <h4 class="text-xs font-semibold tracking-wider text-teal-900 uppercase print:sr-only">
               ${escapeHtml(ui.libelles.missions)}
             </h4>
             <ul class="mt-2 list-disc space-y-1.5 pl-5 text-sm text-slate-700 print:mt-1 print:space-y-0.5 print:text-xs">
               ${exp.missions.map((m) => `<li>${escapeHtml(m)}</li>`).join('')}
             </ul>
           </div>
+          ${
+            exp.resultats
+              ? `
+                <div class="cv-project-results mt-4 print:mt-2">
+                  <h4 class="flex items-center gap-2 text-xs font-semibold tracking-wider text-slate-600 print:text-xs">
+                    <span class="h-2 w-2 shrink-0 bg-teal-900" aria-hidden="true"></span>
+                    <span>Projets et résultats :</span>
+                  </h4>
+                  <p class="mt-2 text-sm text-slate-700 print:mt-1 print:text-xs">${escapeHtml(exp.resultats)}</p>
+                </div>
+              `
+              : ''
+          }
         </article>
       `
     )
@@ -558,7 +571,7 @@ const renderCompetences = (data) => {
     .map(
       (cat) => `
         <article class="rounded-xl border border-slate-200 bg-slate-50/70 p-5 print:rounded-lg print:bg-white print:p-3">
-          <h3 class="text-base font-bold text-slate-900 print:text-sm">
+          <h3 class="border-l-2 border-teal-900 pl-2 text-base font-bold text-slate-900 print:text-sm">
             ${escapeHtml(cat.categorie)}
           </h3>
           <ul class="mt-3 flex flex-wrap gap-2 print:mt-2">
@@ -570,7 +583,7 @@ const renderCompetences = (data) => {
                   ? Math.min(100, Math.max(0, Number.parseInt(skill.niveau, 10) || 100))
                   : 100
                 return `
-                  <li class="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-800 print:px-2 print:py-1 print:text-xs">
+                  <li class="cv-skill-chip inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-800 print:px-2 print:py-1 print:text-xs">
                     <span>${escapeHtml(nom)}</span>
                     ${
                       niveau
@@ -729,17 +742,25 @@ const renderContact = (data) => {
     .map((el) => {
       const safeHref = sanitizeHref(el.href)
       const external = isExternalHref(safeHref)
+      const isSocial = el.type === 'linkedin' || el.type === 'github'
+      const linkStyle = isSocial
+        ? 'cv-social-contact active:scale-[0.98]'
+        : 'border-slate-700 bg-slate-800/80 hover:border-teal-400 hover:bg-slate-800'
+      const iconStyle = isSocial ? 'bg-white text-teal-900' : 'bg-light text-slate-900'
+      const layoutStyle = isSocial ? '' : 'min-[360px]:col-span-2 sm:col-span-1'
+      const textStyle = isSocial ? 'text-slate-900' : 'text-white'
+      const labelStyle = isSocial ? 'text-slate-600' : 'text-slate-300'
       return `
         <a
           href="${escapeHtml(safeHref)}"
           ${external ? 'target="_blank" rel="noopener noreferrer"' : ''}
-          class="flex items-center gap-3 rounded-xl border border-slate-700 bg-slate-800/80 px-4 py-3 text-sm text-white transition-colors hover:border-teal-400 hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 print:border-slate-300 print:bg-white print:px-3 print:py-2 print:text-xs print:text-slate-900"
+          class="cv-interactive ${layoutStyle} flex min-h-14 items-center gap-3 rounded-xl border px-4 py-3 text-sm ${textStyle} transition-colors ${linkStyle} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-300 print:border-slate-300 print:bg-white print:px-3 print:py-2 print:text-xs print:text-slate-900"
         >
-          <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-light text-slate-900 print:bg-slate-100">
-            ${getLucideIcon(contactIcons[el.type], 'h-5 w-5')}
+          <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${iconStyle} print:bg-slate-100 print:text-slate-900">
+            ${getIconSvg(el.type)}
           </span>
           <span class="min-w-0">
-            <span class="block text-xs font-medium text-slate-300 print:text-slate-600">${escapeHtml(el.label)}</span>
+            <span class="block text-xs font-medium ${labelStyle} print:text-slate-600">${escapeHtml(el.label)}</span>
             <span class="block truncate font-semibold">${escapeHtml(el.valeur)}</span>
           </span>
           ${external ? `<span class="sr-only">${escapeHtml(ui.lienExterneSuffixe)}</span>` : ''}
@@ -757,7 +778,7 @@ const renderContact = (data) => {
     >
       <div class="mb-5 border-b border-slate-700 pb-3 print:mb-3 print:border-slate-200 print:pb-2">
         <h2 id="contact-titre" class="flex items-center gap-2.5 text-xl font-bold tracking-tight text-white sm:text-2xl print:text-lg print:text-slate-900">
-          <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-light text-slate-900 print:bg-slate-100">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-teal-900 text-white print:bg-slate-100 print:text-slate-900">
             ${getLucideIcon(sectionIcons.contact, 'h-5 w-5')}
           </span>
           <span>${escapeHtml(sections.contact.titre)}</span>
@@ -782,7 +803,7 @@ const renderContact = (data) => {
           : ''
       }
 
-      <div class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3 print:mt-3 print:grid-cols-3 print:gap-2">
+      <div class="mt-5 grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:grid-cols-3 print:mt-3 print:grid-cols-3 print:gap-2">
         ${elementsHtml}
       </div>
     </section>
@@ -813,7 +834,7 @@ const renderQrCode = (data) => `
           type="button"
           id="download-qr-code"
           disabled
-          class="mt-4 inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-teal-900 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 print:hidden"
+          class="cv-interactive mt-4 inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-teal-900 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800 print:hidden"
         >
           ${getLucideIcon(Download, 'h-4 w-4')}
           <span>${escapeHtml(data.ui.qrTelecharger)}</span>
